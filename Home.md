@@ -7,9 +7,9 @@ ipconfig - the default view without all details.
 ipconfig /all - the full details of interfaces.
 
 The equivalent in this tool would be:
-ipconfigcore (for the windows build)
-ipconfigcore-mac (for the macos build)
+ipconfigcore.exe (for the windows build)
+ipconfigcore (for the macos build)
 
-ipconfigcore /all (for the windows build.
-ipconfigcore-mac /all (for the macos build)
+ipconfigcore.exe /all (for the windows build.
+ipconfigcore /all (for the macos build)
 
