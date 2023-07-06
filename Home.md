@@ -1,6 +1,6 @@
 # Welcome to the ipconfigcore wiki!
 
-This project aims to implement the view functionality of **ipconfig** from windows in a cross-platform manner for both **windows** and **macOS** using **.NET 7**.
+This project aims to implement the view functionality of **ipconfig** from windows in a cross-platform manner for both **windows** and **macOS/linux** using **.NET 7**.
 
 We have a full clone of the functionality of the following modes in ipconfig from Microsoft.
 
