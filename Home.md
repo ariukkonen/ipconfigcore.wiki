@@ -12,11 +12,11 @@ The equivalent in this tool would be:
 
 **ipconfigcore.exe** (for the **windows** build)
 
-**ipconfigcore** (for the **macOS** build)
+**ipconfigcore** (for the **macOS/linux** build)
 
 and
 
 **ipconfigcore.exe /all** (for the **windows** build).
 
-**ipconfigcore /all** (for the **macOS** build)
+**ipconfigcore /all** (for the **macOS/linux** build)
 
